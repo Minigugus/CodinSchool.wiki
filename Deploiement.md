@@ -49,13 +49,13 @@ Cette variable indique le secret à utiliser pour générer les jetons de connex
 Vous pouvez spécifier cette variable avec cette commande :
  - Unix (Linux, Mac)
 ```sh
-export SECRET_JWT=votre_secret
 # export SECRET_JWT=[VOTRE_SECRET_ICI]
+export SECRET_JWT=votre_secret
 ```
  - Windows
 ```batch
-set SECRET_JWT=votre_secret
 :: set SECRET_JWT=[VOTRE_SECRET_ICI]
+set SECRET_JWT=votre_secret
 ```
 
 Pour résumer, sous Linux, il vous faudra entrer les commandes similaire à celles-ci :
@@ -90,7 +90,9 @@ Sans Docker, il est nécessaire d'installer [Node.JS](https://nodejs.org/fr/).
 
 Ensuite, il vous faut installer les dépendances de CodinSchool (toujours dans le dossier du projet) :
 ```sh
-npm install --save-dev # Le `--save-dev` sert à installer les dépendances développeurs, nécessaires pour compiler les sources en HTML/CSS/JS (avec Webpack).
+# Le `--save-dev` sert à installer les dépendances développeurs,
+# nécessaires pour compiler les sources en HTML/CSS/JS (avec Webpack).
+npm install --save-dev 
 ```
 
 Il ne vous reste plus qu'à lancer le serveur, dans l'un des 2 modes suivants (au choix).
@@ -122,8 +124,11 @@ set NODE_ENV=production
 
 Ensuite, il suffit d'entrer les commandes suivante :
 ```sh
-npm run build # Compile les fichiers source en HTML/CSS/JS (avec Webpack) dans le dossier `dist`
-npm run serve:production # Lance le serveur CodinSchool avec l'API GraphQL incluse
+# Compile les fichiers source en HTML/CSS/JS (avec Webpack) dans le dossier `dist`
+npm run build
+
+# Lance le serveur CodinSchool avec l'API GraphQL incluse
+npm run serve:production
 ```
 
 Les ports suivants sont donc exposés :
