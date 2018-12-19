@@ -7,7 +7,7 @@ CodinSchool est basé sur une architecture [Microservices](https://www.docker.co
 ## Notes importantes
 
  - Docker utilise des conteneurs, qui **ne sont pas des machines virtuelles**. Plus de détails [ici](https://www.supinfo.com/articles/single/104-qu-est-que-docker-pourquoi-est-il-different-machines-virtuelles) (en Français).
- - Rien n'empêche d'exécuter le serveur sans passer par Docker, bien que cela complique l'installation étant donné que le projet dépend de plusieurs services (Base de données PostgreSQL et Serveur d'évaluation du code utilisateur, en outre). Voir [`Exécuter le serveur (sans Docker)`](#executer-le-serveur-sans-docker) pour plus de détails sur cette procédure.
+ - Rien n'empêche d'exécuter le serveur sans passer par Docker, bien que cela complique l'installation étant donné que le projet dépend de plusieurs services (Base de données PostgreSQL et Serveur d'évaluation du code utilisateur, en outre). Voir [`Exécuter le serveur (sans Docker)`](#exécuter-le-serveur-sans-docker) pour plus de détails sur cette procédure.
  - Cette documentation utilise la notion de `mode` pour distinguer l'utilisation faîte du projet, mais n'est pas demandée par Docker. Il s'agit d'un choix de l'équipe de développement pour simplifier la maintenance du projet.
 
 ## Preliminaires
